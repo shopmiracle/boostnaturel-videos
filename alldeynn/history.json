@@ -219,5 +219,72 @@
   "pal": "lilas",
   "theme": "bold",
   "fichier": "2026-11-22_quiz_vitamin-d-3-5000-iu-chewable-1"
+ },
+ {
+  "date": "2026-11-23",
+  "cat": true,
+  "p": "source7-gelato-choco-beurre-cacahuete",
+  "s": "ticker",
+  "pal": "sable",
+  "hook": 0,
+  "m": "cc0_Wisdom_in_the_Sun.mp3",
+  "fichier": "2026-11-23_source7-gelato-choco-beurre-cacahuete_ticker_sable.mp4"
+ },
+ {
+  "date": "2026-11-24",
+  "f": "edu",
+  "cat": true,
+  "p": "super-potency-vitamin-d3",
+  "pal": "rose",
+  "theme": "edito",
+  "fichier": "2026-11-24_edu_super-potency-vitamin-d3"
+ },
+ {
+  "date": "2026-11-25",
+  "cat": true,
+  "p": "source7-gelato-chocolat",
+  "s": "neon",
+  "pal": "bleu",
+  "hook": 0,
+  "m": "cc0_Inspiration.mp3",
+  "fichier": "2026-11-25_source7-gelato-chocolat_neon_bleu.mp4"
+ },
+ {
+  "date": "2026-11-26",
+  "f": "qr",
+  "cat": true,
+  "p": "carbo-multi-max-1kg",
+  "pal": "menthe",
+  "theme": "douce",
+  "fichier": "2026-11-26_qr_carbo-multi-max-1kg"
+ },
+ {
+  "date": "2026-11-27",
+  "cat": true,
+  "p": "peptides-collagene-applied",
+  "s": "trio",
+  "pal": "menthe",
+  "hook": 0,
+  "m": "cc0_City_Sunshine.mp3",
+  "fichier": "2026-11-27_peptides-collagene-applied_trio_menthe.mp4"
+ },
+ {
+  "date": "2026-11-28",
+  "f": "routine",
+  "cat": true,
+  "p": "pre-kaged-explosion-de-baies",
+  "pal": "sable",
+  "theme": "pop",
+  "fichier": "2026-11-28_routine_pre-kaged-explosion-de-baies"
+ },
+ {
+  "date": "2026-11-29",
+  "cat": true,
+  "p": "collaregen-olimp-400g",
+  "s": "carte",
+  "pal": "bleu",
+  "hook": 0,
+  "m": "gen_douce.m4a",
+  "fichier": "2026-11-29_collaregen-olimp-400g_carte_bleu.mp4"
  }
 ]
