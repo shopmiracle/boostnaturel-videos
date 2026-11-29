@@ -286,5 +286,71 @@
   "hook": 0,
   "m": "gen_douce.m4a",
   "fichier": "2026-11-29_collaregen-olimp-400g_carte_bleu.mp4"
+ },
+ {
+  "date": "2026-11-30",
+  "cat": true,
+  "p": "r1-whey-blend-rule-one",
+  "s": "flash",
+  "pal": "rose",
+  "hook": 0,
+  "m": "gen_zen.m4a",
+  "fichier": "2026-11-30_r1-whey-blend-rule-one_flash_rose.mp4"
+ },
+ {
+  "date": "2026-12-01",
+  "f": "duo",
+  "cat": true,
+  "p": "mykind-vegan-d3-spray",
+  "pal": "menthe",
+  "theme": "bold",
+  "fichier": "2026-12-01_duo_mykind-vegan-d3-spray"
+ },
+ {
+  "date": "2026-12-02",
+  "f": "edu",
+  "cat": true,
+  "p": "carb-x-applied-nutrition",
+  "pal": "lilas",
+  "theme": "edito",
+  "fichier": "2026-12-02_edu_carb-x-applied-nutrition"
+ },
+ {
+  "date": "2026-12-03",
+  "cat": true,
+  "p": "pump-non-stim-raw-ananas",
+  "s": "marque",
+  "pal": "rose",
+  "hook": 0,
+  "m": "cc0_Natural_Vibes.mp3",
+  "fichier": "2026-12-03_pump-non-stim-raw-ananas_marque_rose.mp4"
+ },
+ {
+  "date": "2026-12-04",
+  "f": "qr",
+  "cat": true,
+  "p": "casein-protein-applied",
+  "pal": "bleu",
+  "theme": "neon",
+  "fichier": "2026-12-04_qr_casein-protein-applied"
+ },
+ {
+  "date": "2026-12-05",
+  "cat": true,
+  "p": "peptides-collagene-applied",
+  "s": "ticker",
+  "pal": "rose",
+  "hook": 0,
+  "m": "gen_velours.m4a",
+  "fichier": "2026-12-05_peptides-collagene-applied_ticker_rose.mp4"
+ },
+ {
+  "date": "2026-12-06",
+  "f": "routine",
+  "cat": true,
+  "p": "clear-isolate-weider-500g",
+  "pal": "sable",
+  "theme": "douce",
+  "fichier": "2026-12-06_routine_clear-isolate-weider-500g"
  }
 ]
