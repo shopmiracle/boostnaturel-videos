@@ -419,5 +419,71 @@
   "hook": 0,
   "m": "cc0_City_Sunshine.mp3",
   "fichier": "2026-12-13_pre-kaged-berry-blast-604g_catalogue_bleu.mp4"
+ },
+ {
+  "date": "2026-12-14",
+  "f": "chiffre",
+  "cat": true,
+  "p": "r1-whey-blend-frozen-banana-87",
+  "pal": "menthe",
+  "theme": "douce",
+  "fichier": "2026-12-14_chiffre_r1-whey-blend-frozen-banana-87"
+ },
+ {
+  "date": "2026-12-15",
+  "cat": true,
+  "p": "vitamins-d3-k2-50mcg-75mcg-60",
+  "s": "magazine",
+  "pal": "menthe",
+  "hook": 0,
+  "m": "gen_aube.m4a",
+  "fichier": "2026-12-15_vitamins-d3-k2-50mcg-75mcg-60_magazine_menthe.mp4"
+ },
+ {
+  "date": "2026-12-16",
+  "f": "quiz",
+  "cat": true,
+  "p": "the-curse-sour-candy-250g",
+  "pal": "lilas",
+  "theme": "pop",
+  "fichier": "2026-12-16_quiz_the-curse-sour-candy-250g"
+ },
+ {
+  "date": "2026-12-17",
+  "f": "duo",
+  "cat": true,
+  "p": "gold-whey-milk-chocolate-500g",
+  "pal": "bleu",
+  "theme": "edito",
+  "fichier": "2026-12-17_duo_gold-whey-milk-chocolate-500g"
+ },
+ {
+  "date": "2026-12-18",
+  "cat": true,
+  "p": "carbo-multi-max-allnutrition-g",
+  "s": "ticket",
+  "pal": "bleu",
+  "hook": 0,
+  "m": "cc0_Inspiration.mp3",
+  "fichier": "2026-12-18_carbo-multi-max-allnutrition-g_ticket_bleu.mp4"
+ },
+ {
+  "date": "2026-12-19",
+  "f": "edu",
+  "cat": true,
+  "p": "pump-non-stim-pineapple-480g",
+  "pal": "sable",
+  "theme": "neon",
+  "fichier": "2026-12-19_edu_pump-non-stim-pineapple-480g"
+ },
+ {
+  "date": "2026-12-20",
+  "cat": true,
+  "p": "animal-whey-cookies-cream-2270",
+  "s": "neon",
+  "pal": "sable",
+  "hook": 0,
+  "m": "gen_velours.m4a",
+  "fichier": "2026-12-20_animal-whey-cookies-cream-2270_neon_sable.mp4"
  }
 ]
